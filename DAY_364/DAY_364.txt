@@ -1,0 +1,27 @@
+# DukePlace — Development Progress
+
+## Project Status
+
+I have been actively developing DukePlace in a separate local project directory.
+
+Rather than pushing unfinished code directly into this repository, I have been working on the application independently, focusing on its frontend, backend, database integration and functionality.
+
+## Work Completed
+
+- Built the Streamlit frontend.
+- Integrated FastAPI backend.
+- Implemented user registration and OTP verification.
+- Implemented login functionality.
+- Connected the Explore page to the projects API.
+- Integrated Community posts with SQLite database storage.
+- Connected the Account dashboard with community post data.
+
+## Current Focus
+
+Completing the user profile system, project management functionality, community improvements, authentication security and overall application testing.
+
+## Next Milestone
+
+Complete the core DukePlace functionality, review the application and prepare it for deployment.
+
+**Development approach:** Build, test, improve and document each feature before integrating the final project into the repository.
